@@ -1,0 +1,129 @@
+/* region common */
+body {
+    margin: 0%;
+    background-color: rgb(236, 236, 236);
+}
+
+header {
+    width: 100%;
+    background-color: aliceblue;
+}
+
+main {
+    width: 100%;
+}
+
+/* endregion common */
+
+/* region app_header */
+.container_h {
+    width: 90%;
+    margin: auto;
+}
+
+.logo_img {
+    vertical-align: middle;
+    margin-top: 5px;
+}
+
+.logo_text {
+    vertical-align: middle;
+    font-size: medium;
+    font-size: 2rem;
+}
+
+/* endregion app_header */
+
+/* region app_main */
+
+.container_m {
+    width: 60%;
+    margin: auto;
+    margin-top: 3rem;
+    background-color: aliceblue;
+    border-radius: 3px;
+}
+
+.container_section {
+    width: 85%;
+    margin: auto;
+}
+
+.button {
+    padding-top: 1rem;
+
+}
+
+.btn_task {
+    background-color: rgb(0, 81, 255);
+    border: 0px solid;
+    border-radius: 4px;
+    color: aliceblue;
+    padding: 0.4rem;
+    font-size: 10px;
+}
+
+.btn_section {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid grey;
+    border-radius: 4px;
+    color: grey;
+    padding: 0.4rem;
+    font-size: 10px;
+    margin-left: 2px;
+}
+
+h4 {
+    margin-bottom: 0%;
+}
+
+p {
+    margin-top: 0%;
+
+}
+
+.titolo {
+    font-size: 0.9rem;
+}
+
+.btn {
+    border: 0px solid;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 0.6rem;
+    margin-left: 1rem;
+}
+
+.editorial {
+    background-color: rgb(0, 81, 255);
+    color: aliceblue;
+}
+
+.q1 {
+    background-color: rgb(162, 0, 255);
+    color: aliceblue;
+}
+
+.recruiting {
+    background-color: rgb(0, 185, 59);
+    color: aliceblue;
+}
+
+.mobile {
+    background-color: rgb(205, 171, 0);
+    color: aliceblue;
+
+
+}
+
+.website {
+    background-color: rgb(255, 2, 242);
+    color: aliceblue;
+
+}
+
+.sales {
+    background-color: rgb(139, 213, 0);
+    color: aliceblue;
+
+}
