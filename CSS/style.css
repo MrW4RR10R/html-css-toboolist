@@ -13,6 +13,12 @@ main {
     width: 100%;
 }
 
+hr {
+    border: none;
+    height: 2px;
+    background-color: rgb(236, 236, 236);
+}
+
 /* endregion common */
 
 /* region app_header */
@@ -37,14 +43,14 @@ main {
 /* region app_main */
 
 .container_m {
-    width: 60%;
+    width: 70%;
     margin: auto;
-    margin-top: 3rem;
+    margin-top: 2rem;
     background-color: aliceblue;
     border-radius: 3px;
 }
 
-.container_section {
+.container {
     width: 85%;
     margin: auto;
 }
